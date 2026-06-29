@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Mediamatikerin</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+/* NAV */
+nav {
+    position: fixed;
+    width: 100%;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00f7ff;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    background: linear-gradient(90deg, #00f7ff, #ff00ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    margin-top: 20px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #00f7ff, #ff00ff);
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #00f7ff;
+}
+
+/* GLASS CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 20px;
+    backdrop-filter: blur(15px);
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 25px rgba(0,255,255,0.3);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    gap: 30px;
+}
+
+.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+/* TITLES */
+h2 {
+    margin-bottom: 40px;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* SKILLS */
+.skill {
+    text-align: center;
+}
+
+.skill:hover {
+    color: #00f7ff;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px;
+    opacity: 0.6;
+}
+
+/* ANIMATION */
+.fade-in {
+    animation: fadeIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h3>✨ Mein Portfolio</h3>
+    <div>
+        <a href="#about">Über mich</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projekte</a>
+        <a href="#contact">Kontakt</a>
+    </div>
+</nav>
+
+<section class="hero fade-in">
+    <div>
+        <h1>Hi, ich bin Fiona</h1>
+        <p>Mediamatikerin | Kreativ | Digital Design | Web</p>
+        <a href="#projects" class="btn">Meine Arbeiten</a>
+    </div>
+</section>
+
+<section id="about" class="fade-in">
+    <h2>Über mich</h2>
+    <div class="card">
+        <p>
+            Ich bin Mediamatikerin mit Leidenschaft für Design, Code und kreative digitale Lösungen.
+            Ich kombiniere Technik mit Ästhetik und erschaffe moderne, interaktive Erlebnisse.
+        </p>
+    </div>
+</section>
+
+<section id="skills" class="fade-in">
+    <h2>Skills</h2>
+    <div class="grid grid-3">
+        <div class="card skill">HTML & CSS</div>
+        <div class="card skill">JavaScript</div>
+        <div class="card skill">UI/UX Design</div>
+        <div class="card skill">Adobe Tools</div>
+        <div class="card skill">Video Editing</div>
+        <div class="card skill">Social Media</div>
+    </div>
+</section>
+
+<section id="projects" class="fade-in">
+    <h2>Projekte</h2>
+    <div class="grid grid-3">
+        <div class="card">
+            <h3>Projekt 1</h3>
+            <p>Modernes Webdesign mit Animationen.</p>
+        </div>
+        <div class="card">
+            <h3>Projekt 2</h3>
+            <p>Branding & Social Media Kampagne.</p>
+        </div>
+        <div class="card">
+            <h3>Projekt 3</h3>
+            <p>Video & Motion Design.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="fade-in">
+    <h2>Kontakt</h2>
+    <div class="card">
+        <p>Email: dein@email.com</p>
+        <p>Instagram: @deinname</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 | Designed by YOU 🚀
+</footer>
+
+</body>
+</html>
